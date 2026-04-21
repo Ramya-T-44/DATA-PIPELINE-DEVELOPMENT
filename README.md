@@ -13,7 +13,7 @@
 *MENTOR* : NEELA SANTHOSH
 
 **Description**
-# 📊 Task 1: Data Pipeline using Titanic Dataset
+#  Task 1: Data Pipeline using Titanic Dataset
 
 In Task 1, a complete data processing and machine learning pipeline was developed using a real-world dataset, namely the Titanic dataset. The primary objective of this task was to understand how raw data can be transformed into a usable format for predictive modeling. This task plays a crucial role in any data science workflow, as real-world data is often incomplete, inconsistent, and unstructured.
 
