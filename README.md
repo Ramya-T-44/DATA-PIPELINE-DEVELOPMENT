@@ -28,5 +28,7 @@ The dataset was then split into training and testing sets using train_test_split
 After training, the model was evaluated using metrics such as accuracy score. The pipeline ensures a systematic flow from data preprocessing to model evaluation, making the process efficient and reproducible.
 
 Overall, this task provided hands-on experience in building a data pipeline, which is a fundamental concept in data science. It demonstrated how raw data can be cleaned, transformed, and used to build predictive models. This knowledge is highly applicable in real-world scenarios such as customer analysis, fraud detection, and healthcare predictions.
+
+
 **Output**
 https://github.com/Ramya-T-44/DATA-PIPELINE-DEVELOPMENT/issues/1#issue-4302190553
